@@ -19,9 +19,22 @@ Busco integrar expertise técnica e segurança para garantir a robustez operacio
 
 ## 💼 Experiência Profissional
 
-**Assistente de TI** | Cab Tecnologia, Belo Horizonte
+**Analista de TI** | Grupo Consominas, Belo Horizonte
 
-*Período: Fevereiro, 2024 – Presente*
+*Período: Abril, 2026 – Presente*
+
+* Desenvolvimento fullstack: React, Python, Sql Server, LSP
+* Suporte e desenvolvimento no ERP Sênior, incluindo produtos HCM e TMS.
+* Suporte técnico especializado a usuários e à infraestrutura de redes.
+* Configuração e administração de equipamentos de rede, incluindo servidores, access points, switches e firewall PFSense.
+* Gerenciamento de servidores Windows Server e Linux Ubuntu, com implementação de rotinas de backup em nuvem e local.
+* Liderança em projetos de infraestrutura, com destaque para a implementação de SharePoint com Microsoft 365.
+* Desenvolvimento de práticas de Governança de TI, incluindo a criação de documentação de processos e gestão de inventário de ativos.
+
+
+**Tecnico de Tecnologia da Informação III** | Cab Tecnologia, Belo Horizonte
+
+*Período: Fevereiro, 2024 – Fevereiro, 2026*
 
 * Desenvolvimento fullstack: React, Python, Sql Server
 * Suporte técnico especializado a usuários e à infraestrutura de redes.
@@ -49,6 +62,11 @@ Busco integrar expertise técnica e segurança para garantir a robustez operacio
 ---
 
 ## 🎓 Formação Acadêmica
+
+**Especialização em Engenharia da Computação** | Universidade Anhanguera Educacional
+
+*Período: Maio, 2026 – Junho, 2027*
+* **Principais Tópicos:** Desenvolvimento fullstack, cibersegurança, IoT, DevSecOps, arquitetura de software, administração de banco de dados, administração de cloud.
 
 **Especialização em Segurança da Informação** | Universidade Estácio de Sá
 
