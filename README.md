@@ -91,7 +91,7 @@ Busco integrar expertise técnica e segurança para garantir a robustez operacio
 <br>
 Sistema de gerenciamento de chamados. Conecta ao e-mail via imap e cadastra os chamados no banco. Permite responder, fundir chamados e alterá-los. Contém uma página de analytics.
 <br>
-*__Tecnologias:__ Python, API Rest, SQLite, React, JavaScript.*
+*__Tecnologias:__ Python, API Rest, PostgrSQL, React, JavaScript.*
 
 **[CourseFlow](https://github.com/Marlon1337s/CourseFlow)**
 <br>
